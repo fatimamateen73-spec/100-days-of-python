@@ -1,0 +1,15 @@
+#i = 0
+#while (i< 3):
+    #print(i)
+    #i += 1
+#j = int(input("Enter a number: "))
+#while (j < 10):
+#    print(j)
+#    j += 1
+while True:
+    password = input("Enter the password: ")
+    if password == "python123":
+        print("Access granted.")
+        break
+    if password != "python123":
+        print("Access denied. Try again.")
